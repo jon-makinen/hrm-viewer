@@ -1,0 +1,60 @@
+2026-12-07 02:16:47.122 Df XProtectPluginService[752:12f6] [com.apple.xpc:connection] [0x10263ef80] invalidated because the client process (pid 430) either cancelled the connection or exited
+2026-12-07 02:16:47.123 Df XProtect[88:2ba] [com.apple.xpc:connection] [0x13ef04a40] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-07 02:16:47.123 Df launchd[1:92a] [gui/501/com.apple.XProtect.agent.scan.startup [430]:] exited due to exit(0), ran for 49978ms
+2026-12-07 02:16:47.123 Df launchd[1:92a] [gui/501/com.apple.XProtect.agent.scan.startup [430]:] service state: exited
+2026-12-07 02:16:47.123 Df launchd[1:92a] [gui/501/com.apple.XProtect.agent.scan.startup [430]:] internal event: EXITED, code = 0
+2026-12-07 02:16:47.123 Df launchd[1:92a] [gui/501/com.apple.XProtect.agent.scan.startup [430]:] service state: not running
+2026-12-07 02:16:47.123 Df launchd[1:92a] [pid/430 [XProtect]:] shutting down
+2026-12-07 02:16:47.123 Df launchd[1:92a] [pid/430 [XProtect]:] cleaning up
+2026-12-07 02:16:47.123 Df XProtectPluginService[738:12ab] [com.apple.xpc:connection] [0x102770e70] invalidated because the client process (pid 88) either cancelled the connection or exited
+2026-12-07 02:16:47.123 F  XProtect[88:127f] [com.apple.XProtectFramework:Runner] XPC connection invalidated
+2026-12-07 02:16:47.123 Df XProtect[88:2ba] [com.apple.XProtectFramework:Runner] Finished system scan, ran as 0
+2026-12-07 02:16:47.123 Df launchd[1:e08] [system/com.apple.XProtect.daemon.scan.startup [88]:] exited due to exit(0), ran for 64750ms
+2026-12-07 02:16:47.123 Df launchd[1:e08] [system/com.apple.XProtect.daemon.scan.startup [88]:] service state: exited
+2026-12-07 02:16:47.123 Df launchd[1:e08] [system/com.apple.XProtect.daemon.scan.startup [88]:] internal event: EXITED, code = 0
+2026-12-07 02:16:47.124 Df launchd[1:e08] [system/com.apple.XProtect.daemon.scan.startup [88]:] service state: not running
+2026-12-07 02:16:47.124 Df launchd[1:e08] [pid/88 [XProtect]:] shutting down
+2026-12-07 02:16:47.124 Df launchd[1:e08] [pid/88 [XProtect]:] cleaning up
+2026-12-07 02:18:35.512 Df syspolicyd[246:3067] [com.apple.securityd:SecError] Error checking with notarization daemon: 3
+2026-12-07 02:18:35.612 Df syspolicyd[246:3067] [com.apple.securityd:SecError] Error checking with notarization daemon: 3
+2026-12-07 02:18:35.654 Df syspolicyd[246:3067] [com.apple.securityd:security_exception] MacOS error: -67018
+2026-12-07 02:18:35.714 Df launchd[1:178a] [pid/2746/com.apple.XprotectFramework.AnalysisService:] initialized endpoint after lookup
+2026-12-07 02:18:35.719 Df launchd[1:178d] [pid/2746/com.apple.XprotectFramework.AnalysisService:] internal event: WILL_SPAWN, code = 0
+2026-12-07 02:18:35.719 Df launchd[1:178d] [pid/2746/com.apple.XprotectFramework.AnalysisService:] service state: spawn scheduled
+2026-12-07 02:18:35.719 Df launchd[1:178d] [pid/2746/com.apple.XprotectFramework.AnalysisService:] service state: spawning
+2026-12-07 02:18:35.719 Df launchd[1:178d] [pid/2746/com.apple.XprotectFramework.AnalysisService:] launching: ipc (mach)
+2026-12-07 02:18:35.720 Df launchd[1:178d] [pid/2746/com.apple.XprotectFramework.AnalysisService [2748]:] xpcproxy spawned with pid 2748
+2026-12-07 02:18:35.720 Df launchd[1:178d] [pid/2746/com.apple.XprotectFramework.AnalysisService [2748]:] internal event: SPAWNED, code = 0
+2026-12-07 02:18:35.720 Df launchd[1:178d] [pid/2746/com.apple.XprotectFramework.AnalysisService [2748]:] service state: xpcproxy
+2026-12-07 02:18:35.720 Df launchd[1:178d] [pid/2746/com.apple.XprotectFramework.AnalysisService [2748]:] internal event: SOURCE_ATTACH, code = 0
+2026-12-07 02:18:35.739 Df launchd[1:178a] [pid/2746/com.apple.XprotectFramework.AnalysisService [2748]:] service state: running
+2026-12-07 02:18:35.739 Df launchd[1:178a] [pid/2746/com.apple.XprotectFramework.AnalysisService [2748]:] internal event: INIT, code = 0
+2026-12-07 02:18:35.739 Df launchd[1:178a] [pid/2746/com.apple.XprotectFramework.AnalysisService [2748]:] Successfully spawned XprotectService[2748] because ipc (mach)
+2026-12-07 02:18:35.744 Df launchd[1:178d] [pid/2748 [XprotectService]:] uncorking exec source upfront
+2026-12-07 02:18:35.744 Df launchd[1:178d] [pid/2748 [XprotectService]:] created
+2026-12-07 02:18:35.747 A  XprotectService[2748:307b] (libsystem_info.dylib) Retrieve User by ID
+2026-12-07 02:18:35.784 Df XprotectService[2748:307b] [com.apple.xpc:connection] [0x1010a21e0] activating connection: mach=false listener=true peer=false name=com.apple.XprotectFramework.AnalysisService
+2026-12-07 02:18:35.784 Df launchd[1:178d] [pid/2748 [XprotectService]:] uncorking domain
+2026-12-07 02:18:35.787 Df XprotectService[2748:3081] [com.apple.xpc:connection] [0x1010a2620] activating connection: mach=false listener=false peer=true name=com.apple.XprotectFramework.AnalysisService.peer[2746].0x1010a2620
+2026-12-07 02:18:35.791 Df XprotectService[2748:3082] [com.apple.xpc:connection] [0x1010a5d00] activating connection: mach=true listener=false peer=false name=com.apple.lsd.mapdb
+2026-12-07 02:18:35.799 Df XprotectService[2748:3082] [com.apple.xprotect:xprotect] Using meta-plist from: /var/protected/xprotect/XProtect.bundle/Contents/Resources/XProtect.meta.plist
+2026-12-07 02:18:35.804 Df XprotectService[2748:3082] [com.apple.xpc:connection] [0x6a00b8000] activating connection: mach=true listener=false peer=false name=com.apple.security.syspolicy
+2026-12-07 02:18:35.830 Df syspolicyd[246:3067] [com.apple.securityd:SecError] Error checking with notarization daemon: 3
+2026-12-07 02:18:35.975 Df syspolicyd[246:3067] [com.apple.securityd:SecError] Error checking with notarization daemon: 3
+2026-12-07 02:18:36.018 Df syspolicyd[246:3067] [com.apple.securityd:security_exception] MacOS error: -67018
+2026-12-07 02:18:36.044 Df XprotectService[2748:3082] [com.apple.xpc:connection] [0x6a00b8700] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.daemon
+2026-12-07 02:18:36.044 Df XprotectService[2748:3081] [com.apple.xpc:connection] [0x6a00b8800] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.agent
+2026-12-07 02:18:36.053 Df XprotectService[2748:3082] [com.apple.xprotect:xprotect] Using XProtect rules location: /var/protected/xprotect/XProtect.bundle/Contents/Resources/XProtect.yara
+2026-12-07 02:18:37.312 Df XprotectService[2748:3082] [com.apple.xpc:connection] [0x6a00b8900] activating connection: mach=true listener=false peer=false name=com.apple.analyticsd
+2026-12-07 02:18:37.314 Df XprotectService[2748:3081] [com.apple.xpc:connection] [0x1010a2620] invalidated because the client process (pid 2746) either cancelled the connection or exited
+2026-12-07 02:18:37.315 Df XprotectService[2748:30bc] [com.apple.CoreAnalytics:client] Received configuration update from daemon (initial)
+2026-12-07 02:18:37.519 Df launchd[1:178c] [pid/2746/com.apple.XprotectFramework.AnalysisService [2748]:] signaled service: Killed: 9
+2026-12-07 02:18:37.519 Df launchd[1:178c] [pid/2746/com.apple.XprotectFramework.AnalysisService [2748]:] service state: SIGKILLed
+2026-12-07 02:18:37.519 Df launchd[1:178c] [pid/2746/com.apple.XprotectFramework.AnalysisService [2748]:] scheduling cleanup in 3 sec after sending Killed: 9
+2026-12-07 02:18:37.524 Df launchd[1:178d] [pid/2748 [XprotectService]:] shutting down
+2026-12-07 02:18:37.524 Df launchd[1:178d] [pid/2748 [XprotectService]:] cleaning up
+2026-12-07 02:18:37.524 Df launchd[1:178d] [pid/2746/com.apple.XprotectFramework.AnalysisService [2748]:] exited due to SIGKILL | sent by launchd[1] during teardown of process-scoped services after host exited, ran for 1800ms
+2026-12-07 02:18:37.524 Df launchd[1:178d] [pid/2746/com.apple.XprotectFramework.AnalysisService [2748]:] service state: exited
+2026-12-07 02:18:37.524 Df launchd[1:178d] [pid/2746/com.apple.XprotectFramework.AnalysisService [2748]:] internal event: EXITED, code = 0
+2026-12-07 02:18:37.524 Df launchd[1:178d] [pid/2746/com.apple.XprotectFramework.AnalysisService [2748]:] internal event: PETRIFIED, code = 0
+2026-12-07 02:18:37.524 Df launchd[1:178d] [pid/2746/com.apple.XprotectFramework.AnalysisService [2748]:] service state: not running
